@@ -1,0 +1,6 @@
+torch>=2.5
+numpy==1.26.4
+numba==0.60.0
+Pillow
+trimesh>=4.6
+scipy

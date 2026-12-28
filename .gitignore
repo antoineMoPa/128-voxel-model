@@ -1,0 +1,8 @@
+data/
+run/
+*.log
+*.so
+__pycache__/
+.venv/
+geometry/
+data-rgba/
